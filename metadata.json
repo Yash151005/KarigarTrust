@@ -1,0 +1,6 @@
+{
+  "name": "KarigarTrust",
+  "description": "An agentic, two-sided counter-signed gold ledger for Indian jewellery karigar job-work with integer-milligram math, SHA-256 hash chaining, and multilingual support.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
