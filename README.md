@@ -264,3 +264,9 @@ Verify each link before relying on it.
 *KarigarTrust is complete and ready for demonstration, field validation, and pilot deployment.*
 
 </div>
+
+## 🚀 Deploy to Render
+
+This repository includes a Render Blueprint (`render.yaml`) for deploying KarigarTrust as a static site. In Render, create a new Blueprint from this repository and deploy the `karigartrust` static site. Render builds the Vite app and publishes `dist`; the rewrite rule serves the app for direct links to client-side routes.
+
+The app runs in Demo/Offline mode without configuration. To enable Supabase, set `VITE_SUPABASE_URL` and `VITE_SUPABASE_ANON_KEY` as environment variables for the Render service before deploying. These are embedded into the client-side build, so only use the Supabase public anon key with Row Level Security enabled; never put a service-role key here.
