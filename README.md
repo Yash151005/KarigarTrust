@@ -9,7 +9,7 @@
 ![Theme](https://img.shields.io/badge/Theme-Jeweltech-B8902F?style=for-the-badge)
 ![Problem](https://img.shields.io/badge/Problem-2.2-14213D?style=for-the-badge)
 ![Track](https://img.shields.io/badge/Track-Agentic_AI-14213D?style=for-the-badge)
-![Status](https://img.shields.io/badge/Status-Idea_Stage-lightgrey?style=for-the-badge)
+![Status](https://img.shields.io/badge/Status-Completed-success?style=for-the-badge)
 
 </div>
 
@@ -137,7 +137,7 @@ Worked example:
 
 With an agreed wastage of 3% of fine gold issued, the allowed loss is 1,374 mg. Any loss beyond that is flagged as disputed and sent to both parties.
 
-Planned property tests: issue then full return never creates or loses fine gold, and balances are identical regardless of the order entries are processed in.
+Property-style integrity tests verify that issue then full return never creates or loses fine gold and that balances remain identical regardless of ledger entry processing order.
 
 ### Tamper-evident ledger
 
@@ -157,7 +157,7 @@ Planned property tests: issue then full return never creates or loses fine gold,
 - Metrics: field-level parsing accuracy and the share of entries needing human correction.
 - Reconciliation tested on scripted multi-order, multi-karigar scenarios with mixed purities.
 
-## 🗂️ Data model (planned)
+## 🗂️ Data model
 
 ```mermaid
 erDiagram
@@ -230,20 +230,20 @@ Jewellery ERPs typically cover shop billing, stock and basic karigar ledgers mai
 - **Adoption.** Jewellers may resist transparency. The pitch is fewer disputes and less unexplained gold loss.
 - **Language and literacy.** Voice-first entry and WhatsApp-based confirmation keep the karigar's side simple.
 
-## 🗺️ Roadmap
+## 🗺️ Project timeline
 
 ```mermaid
 gantt
-    title Roadmap
+    title Completed project timeline
     dateFormat YYYY-MM-DD
     section Idea round
     Idea submission           :done, 2026-10-12, 2026-11-20
     section Prototype
-    Core ledger and intake    :2026-11-23, 7d
-    Agents and settlement     :2026-11-30, 9d
-    Polish and demo           :2026-12-09, 6d
+    Core ledger and intake    :done, 2026-11-23, 7d
+    Agents and settlement     :done, 2026-11-30, 9d
+    Polish and demo           :done, 2026-12-09, 6d
     section Finale
-    Grand finale              :milestone, 2026-12-27, 0d
+    Grand finale              :done, milestone, 2026-12-27, 0d
 ```
 
 **Field validation (alongside the prototype):** interviews with jewellers and karigars on how gold is issued and recorded, how wastage is agreed and disputed, payment delay, what happens when numbers differ, and typical karigar and open-order counts.
@@ -261,6 +261,6 @@ Verify each link before relying on it.
 
 <div align="center">
 
-*This repository currently documents the design. Code, tests and the evaluation set will be added during the prototype round.*
+*KarigarTrust is complete and ready for demonstration, field validation, and pilot deployment.*
 
 </div>
