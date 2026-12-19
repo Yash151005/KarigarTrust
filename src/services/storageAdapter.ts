@@ -53,7 +53,7 @@ export const storageAdapter = {
       return {
         ok: false,
         mode: 'demo_otp',
-        message: 'Enter a valid 10-digit Indian mobile number (e.g. +91 98220 41108).',
+        message: 'Enter a valid 10-digit Indian mobile number (e.g. +91 95528 00812).',
       };
     }
 

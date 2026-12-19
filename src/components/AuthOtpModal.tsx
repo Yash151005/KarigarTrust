@@ -14,7 +14,7 @@ interface AuthOtpModalProps {
 export function AuthOtpModal({ open, onClose }: AuthOtpModalProps) {
   const { language, role, setRole, authSession, setAuthSession } = useLedgerStore();
 
-  const [phone, setPhone] = useState(authSession?.phone || '+91 98220 41108');
+  const [phone, setPhone] = useState(authSession?.phone || '+91 95528 00812');
   const [selectedRole, setSelectedRole] = useState<UserRole>(authSession?.role || role);
   const [step, setStep] = useState<'phone' | 'otp'>('phone');
   const [otp, setOtp] = useState('');
@@ -177,7 +177,7 @@ export function AuthOtpModal({ open, onClose }: AuthOtpModalProps) {
                   required
                   value={phone}
                   onChange={(e) => setPhone(e.target.value)}
-                  placeholder="+91 98220 41108"
+                  placeholder="+91 95528 00812"
                   className="w-full min-h-[44px] rounded-lg border border-[#D6D0C4] bg-white pl-9 pr-3 font-mono text-sm dark:border-[#3A3732] dark:bg-[#121110]"
                 />
               </div>

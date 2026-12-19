@@ -69,7 +69,7 @@ export function PrivacyConsentPage() {
   const copy = DPDP_COPY[language];
   const [selectedOrderId, setSelectedOrderId] = useState(orders[0]?.id || '');
   const [requesterPhone, setRequesterPhone] = useState(
-    authSession?.phone || karigars[0]?.phone || '+91 98220 41108'
+    authSession?.phone || karigars[0]?.phone || '+91 95528 00812'
   );
   const [reason, setReason] = useState('Closing account / removing personal phone number');
   const [notice, setNotice] = useState<string | null>(null);
